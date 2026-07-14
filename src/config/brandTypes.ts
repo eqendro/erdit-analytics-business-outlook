@@ -1,0 +1,21 @@
+export type AppBrandConfig = {
+  brandName: string;
+  shortName: string;
+  productName: string;
+  descriptor: string;
+  logoText: string;
+  pageTitle: string;
+  pageDescription: string;
+  socialDescription: string;
+  copyrightName: string;
+  footerDescriptor: string;
+  contactLabel: string;
+  internalPrototypeLabel: string;
+  heroEyebrow: string;
+  heroTitle: string;
+  heroEmphasis: string;
+  heroBody: string;
+  secondaryAction: string;
+  navigation: { label: string; href: string }[];
+  metrics: { value: string; label: string }[];
+};
