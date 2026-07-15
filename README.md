@@ -72,21 +72,17 @@ The output is intended to support an initial commercial conversation. It is not 
 - No email or PDF is generated.
 - Refreshing the page clears entered data.
 
-## Deploy to Vercel
+## Deploying to Vercel
 
-1. Push the repository to GitHub.
-2. Import the repository in Vercel.
-3. Select the Next.js framework preset.
-4. Use `npm run build` as the build command.
-5. No environment variables or external credentials are required.
-6. Deploy and test the complete questionnaire and configured access mode.
-
-Alternatively, with the Vercel CLI installed:
-
-```bash
-vercel
-vercel --prod
-```
+1. Create or sign in to a Vercel account.
+2. Select **Add New Project**.
+3. Import the GitHub repository.
+4. Select the repository root as the root directory (the directory containing `package.json`).
+5. Confirm that Vercel detects the **Next.js** framework.
+6. Add only required public-safe environment variables. The current public prototype requires none; leave `PRIVATE_BRAND_ENABLED` unset so the committed Erdit Analytics configuration is used.
+7. Select **Deploy**.
+8. Verify the generated URL, including the questionnaire, charts, configured commercial access flow, and responsive layout.
+9. Push future updates to GitHub to redeploy automatically.
 
 ## Current limitations
 
